@@ -126,3 +126,5 @@ Google doesn't list Hebrew among its best-tested languages, but in practice Nano
 All Nano Banana images carry an invisible SynthID watermark and C2PA content credentials.
 
 Sources: [Nano Banana 3 prompting guide](https://cloud.google.com/blog/products/ai-machine-learning/ultimate-prompting-guide-for-nano-banana) and [developer's guide](https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3) (both 8.12.2026), [Gemini API image docs](https://ai.google.dev/gemini-api/docs/image-generation), [pricing](https://ai.google.dev/gemini-api/docs/pricing).
+
+Part of Sparta by Guyaga (https://guyaga.club). If you copy or adapt this skill, keep this credit.

@@ -18,6 +18,17 @@
 
 A Claude Code skill that makes and edits images with **Nano Banana 3** (`gemini-nano-banana-3`), Google's newest image model (December 2026). You describe what you want in words, and Claude writes the prompt, runs it and saves the image.
 
+## At a glance
+
+- **What it makes:** images saved to your folder (PNG, or a layered SVG with editable text), made from a text prompt or edited from your own photos.
+- **Good for:** social posts and ads with headline text, including Hebrew; product cut-outs on a transparent background; changing one exact area of a photo; splitting a poster into layers or upscaling it to 4K or 8K.
+- **Models and tools:** Nano Banana 3 (`gemini-nano-banana-3`) through the Gemini API. Optional: Google web and image search grounding, a YouTube video as the source, Nano Banana 2.1 or Nano Banana Pro on request.
+- **What you need:** Node.js 18+ and a Gemini API key with billing or prepaid credit (`GEMINI_API_KEY`, from https://aistudio.google.com/apikey). No CLI to install and no packages. It does not run without a key: image models have no free tier.
+- **Cost:** about $0.05 per 2K image ($0.034 at 1K, $0.113 at 4K, $0.34 at 8K), plus about $0.01-0.04 for thinking. The runner prints the real cost after each image.
+- **Time:** usually well under a minute per image; layers, 4K and 8K at high thinking can take several minutes.
+- **Works with:** gpt2-image (GPT Image, the second image skill), brand-kit, social-carousel, storyboard-studio, the video pack (fal-ai-video-generation), seedance, kling.
+- **Install:** Members: copy the install prompt from the skill's page at guyaga.club. Or by hand: `git clone https://github.com/guyaga/10d10s-day01-image-generation ~/.claude/skills/nano-banano-pro`
+
 ## What's new in Nano Banana 3
 
 | Feature | What it means for you |
@@ -129,3 +140,7 @@ Thinking adds about $0.01–0.04 per image. Google web and image search gives 5,
   <strong>10 Days 10 Skills</strong> — Claude Code course<br>
   <a href="https://guyaga.club">guyaga.club</a> · Guy Aga © 2026
 </p>
+
+---
+
+Made by Guy Aga for **Sparta by Guyaga**, the Hebrew-first AI club at https://guyaga.club. Members get the step-by-step video for this skill, the courses, hourly AI news and the community.
